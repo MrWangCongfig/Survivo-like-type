@@ -1,0 +1,396 @@
+Using pre-set license
+Built from '2022.3/china_unity/release' branch; Version is '2022.3.48f1c1 (076abfb8be7c) revision 486079'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 16176 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\2022.3.48f1c1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+D:/项目/Survivor-like type
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+52571
+Successfully changed project path to: D:/项目/Survivor-like type
+D:/项目/Survivor-like type
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [49400]  Target information:
+
+Player connection [49400]  * "[IP] 26.10.189.57 [Port] 0 [Flags] 2 [Guid] 3373177740 [EditorId] 3373177740 [Version] 1048832 [Id] WindowsEditor(7,Steve) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [49400]  * "[IP] 192.168.2.62 [Port] 0 [Flags] 2 [Guid] 3373177740 [EditorId] 3373177740 [Version] 1048832 [Id] WindowsEditor(7,Steve) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [49400] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [49400] Host joined alternative multi-casting on [225.0.0.222:34997]...
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+Refreshing native plugins compatible for Editor in 436.89 ms, found 7 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.48f1c1 (076abfb8be7c)
+[Subsystems] Discovering subsystems at path D:/Unity/2022.3.48f1c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/项目/Survivor-like type/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4050 Laptop GPU (ID=0x28e1)
+    Vendor:   NVIDIA
+    VRAM:     5921 MB
+    Driver:   32.0.15.7270
+Initialize mono
+Mono path[0] = 'D:/Unity/2022.3.48f1c1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/2022.3.48f1c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/2022.3.48f1c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56832
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/2022.3.48f1c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.010254 seconds.
+- Loaded All Assemblies, in  0.389 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.192 seconds
+Domain Reload Profiling: 570ms
+	BeginReloadAssembly (170ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (0ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (70ms)
+	LoadAllAssembliesAndSetupDomain (102ms)
+		LoadAssemblies (160ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (100ms)
+			TypeCache.Refresh (98ms)
+				TypeCache.ScanAssembly (87ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (192ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (160ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (109ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.899 seconds
+Native extension for WindowsStandalone target not found
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.UI.EditorDispatcher' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.PlasticApp' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Codice.LogWrapper.NetLogger' threw an exception. ---> System.TypeInitializationException: The type initializer for 'log4net.Core.LoggerManager' threw an exception. ---> System.TypeInitializationException: The type initializer for 'log4net.Util.SystemInfo' threw an exception. ---> System.TypeLoadException: Could not resolve type with token 0100006f from typeref (expected class 'System.Configuration.ConfigurationManager' in assembly 'System.Configuration, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a')
+  at log4net.Util.SystemInfo..cctor () [0x00031] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+   --- End of inner exception stack trace ---
+  at log4net.Core.LoggerManager.GetVersionInfo () [0x00039] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+  at log4net.Core.LoggerManager..cctor () [0x00030] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+   --- End of inner exception stack trace ---
+  at log4net.LogManager.GetRepository (System.String repository) [0x00001] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+  at Codice.LogWrapper.NetLogger..cctor () [0x00018] in <feec3139f4c04de6871f4a301f2c1526>:0 
+   --- End of inner exception stack trace ---
+  at (wrapper managed-to-native) System.Object.__icall_wrapper_mono_generic_class_init(intptr)
+  at Codice.LogWrapper.LogManager.GetLogger (System.String name) [0x00015] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.PlasticApp.GetLogger (System.String name) [0x00001] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\PlasticApp.cs:38 
+  at Unity.PlasticSCM.Editor.PlasticApp..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\PlasticApp.cs:392 
+   --- End of inner exception stack trace ---
+  at Unity.PlasticSCM.Editor.UI.EditorDispatcher..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\UI\EditorDispatcher.cs:101 
+   --- End of inner exception stack trace ---
+  at Unity.PlasticSCM.Editor.PackageEntryPoint..cctor () [0x00001] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\PackageEntryPoint.cs:16 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.UVCSPlugin' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.PlasticApp' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Codice.LogWrapper.NetLogger' threw an exception. ---> System.TypeInitializationException: The type initializer for 'log4net.Core.LoggerManager' threw an exception. ---> System.TypeInitializationException: The type initializer for 'log4net.Util.SystemInfo' threw an exception. ---> System.TypeLoadException: Could not resolve type with token 0100006f from typeref (expected class 'System.Configuration.ConfigurationManager' in assembly 'System.Configuration, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a')
+  at log4net.Util.SystemInfo..cctor () [0x00031] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+   --- End of inner exception stack trace ---
+  at log4net.Core.LoggerManager.GetVersionInfo () [0x00039] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+  at log4net.Core.LoggerManager..cctor () [0x00030] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+   --- End of inner exception stack trace ---
+  at log4net.LogManager.GetRepository (System.String repository) [0x00001] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+  at Codice.LogWrapper.NetLogger..cctor () [0x00018] in <feec3139f4c04de6871f4a301f2c1526>:0 
+   --- End of inner exception stack trace ---
+  at (wrapper managed-to-native) System.Object.__icall_wrapper_mono_generic_class_init(intptr)
+  at Codice.LogWrapper.LogManager.GetLogger (System.String name) [0x00015] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.PlasticApp.GetLogger (System.String name) [0x00001] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\PlasticApp.cs:38 
+  at Unity.PlasticSCM.Editor.PlasticApp..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\PlasticApp.cs:392 
+   --- End of inner exception stack trace ---
+  at Unity.PlasticSCM.Editor.UVCSPlugin..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\UVCSPlugin.cs:845 
+   --- End of inner exception stack trace ---
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00001] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Unity.Cloud.Collaborate.UVCSToolbarBoostrap..cctor () [0x00001] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\UnityInternals\UVCSToolbarBoostrap_Legacy.cs:15 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.415 seconds
+Domain Reload Profiling: 1293ms
+	BeginReloadAssembly (183ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (15ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (573ms)
+		LoadAssemblies (550ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (150ms)
+			TypeCache.Refresh (130ms)
+				TypeCache.ScanAssembly (119ms)
+			ScanForSourceGeneratedMonoScriptInfo (14ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (415ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (313ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (99ms)
+			ProcessInitializeOnLoadAttributes (159ms)
+			ProcessInitializeOnLoadMethodAttributes (18ms)
+			AfterProcessingInitializeOnLoad (25ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.10 seconds
+Refreshing native plugins compatible for Editor in 353.56 ms, found 7 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3893 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 63 unused Assets / (73.1 KB). Loaded Objects now: 4417.
+Memory consumption went from 142.0 MB to 141.9 MB.
+Total: 1.955900 ms (FindLiveObjects: 0.163700 ms CreateObjectMapping: 0.061700 ms MarkObjects: 1.605100 ms  DeleteObjects: 0.124600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 47164.605114 seconds.
+  path: Assets/Backrooms Level0
+  artifactKey: Guid(87023dd7d4601b543807d2cd72bd1972) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Backrooms Level0 using Guid(87023dd7d4601b543807d2cd72bd1972) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3d1f1e1d2898e87639498c5a6e0d19f8') in 0.002634 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+TypeLoadException: Could not resolve type with token 0100006f from typeref (expected class 'System.Configuration.ConfigurationManager' in assembly 'System.Configuration, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a')
+  at log4net.Util.SystemInfo..cctor () [0x00031] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+Rethrow as TypeInitializationException: The type initializer for 'log4net.Util.SystemInfo' threw an exception.
+  at log4net.Core.LoggerManager.GetVersionInfo () [0x00039] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+  at log4net.Core.LoggerManager..cctor () [0x00030] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+Rethrow as TypeInitializationException: The type initializer for 'log4net.Core.LoggerManager' threw an exception.
+  at System.AppDomain.DoDomainUnload () [0x00008] in <31687ccd371e4dc6b0c23a1317cf9474>:0 
+
+- Loaded All Assemblies, in  0.725 seconds
+Native extension for WindowsStandalone target not found
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.UI.EditorDispatcher' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.PlasticApp' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Codice.LogWrapper.NetLogger' threw an exception. ---> System.TypeInitializationException: The type initializer for 'log4net.Core.LoggerManager' threw an exception. ---> System.TypeInitializationException: The type initializer for 'log4net.Util.SystemInfo' threw an exception. ---> System.TypeLoadException: Could not resolve type with token 0100006f from typeref (expected class 'System.Configuration.ConfigurationManager' in assembly 'System.Configuration, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a')
+  at log4net.Util.SystemInfo..cctor () [0x00031] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+   --- End of inner exception stack trace ---
+  at log4net.Core.LoggerManager.GetVersionInfo () [0x00039] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+  at log4net.Core.LoggerManager..cctor () [0x00030] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+   --- End of inner exception stack trace ---
+  at log4net.LogManager.GetRepository (System.String repository) [0x00001] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+  at Codice.LogWrapper.NetLogger..cctor () [0x00018] in <feec3139f4c04de6871f4a301f2c1526>:0 
+   --- End of inner exception stack trace ---
+  at (wrapper managed-to-native) System.Object.__icall_wrapper_mono_generic_class_init(intptr)
+  at Codice.LogWrapper.LogManager.GetLogger (System.String name) [0x00015] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.PlasticApp.GetLogger (System.String name) [0x00001] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\PlasticApp.cs:38 
+  at Unity.PlasticSCM.Editor.PlasticApp..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\PlasticApp.cs:392 
+   --- End of inner exception stack trace ---
+  at Unity.PlasticSCM.Editor.UI.EditorDispatcher..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\UI\EditorDispatcher.cs:101 
+   --- End of inner exception stack trace ---
+  at Unity.PlasticSCM.Editor.PackageEntryPoint..cctor () [0x00001] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\PackageEntryPoint.cs:16 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.UVCSPlugin' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Unity.PlasticSCM.Editor.PlasticApp' threw an exception. ---> System.TypeInitializationException: The type initializer for 'Codice.LogWrapper.NetLogger' threw an exception. ---> System.TypeInitializationException: The type initializer for 'log4net.Core.LoggerManager' threw an exception. ---> System.TypeInitializationException: The type initializer for 'log4net.Util.SystemInfo' threw an exception. ---> System.TypeLoadException: Could not resolve type with token 0100006f from typeref (expected class 'System.Configuration.ConfigurationManager' in assembly 'System.Configuration, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a')
+  at log4net.Util.SystemInfo..cctor () [0x00031] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+   --- End of inner exception stack trace ---
+  at log4net.Core.LoggerManager.GetVersionInfo () [0x00039] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+  at log4net.Core.LoggerManager..cctor () [0x00030] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+   --- End of inner exception stack trace ---
+  at log4net.LogManager.GetRepository (System.String repository) [0x00001] in <e1a77b5dfa0c4a1f8ba616c017f5e0b8>:0 
+  at Codice.LogWrapper.NetLogger..cctor () [0x00018] in <feec3139f4c04de6871f4a301f2c1526>:0 
+   --- End of inner exception stack trace ---
+  at (wrapper managed-to-native) System.Object.__icall_wrapper_mono_generic_class_init(intptr)
+  at Codice.LogWrapper.LogManager.GetLogger (System.String name) [0x00015] in <feec3139f4c04de6871f4a301f2c1526>:0 
+  at Unity.PlasticSCM.Editor.PlasticApp.GetLogger (System.String name) [0x00001] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\PlasticApp.cs:38 
+  at Unity.PlasticSCM.Editor.PlasticApp..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\PlasticApp.cs:392 
+   --- End of inner exception stack trace ---
+  at Unity.PlasticSCM.Editor.UVCSPlugin..cctor () [0x00000] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\UVCSPlugin.cs:845 
+   --- End of inner exception stack trace ---
+  at Unity.PlasticSCM.Editor.Toolbar.UVCSToolbar..cctor () [0x00001] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\UVCSToolbar\UVCSToolbar.cs:12 
+   --- End of inner exception stack trace ---
+  at Unity.Cloud.Collaborate.UVCSToolbarBoostrap..cctor () [0x00001] in .\Library\PackageCache\com.unity.collab-proxy@2.12.4\Editor\UnityInternals\UVCSToolbarBoostrap_Legacy.cs:15 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.478 seconds
+Domain Reload Profiling: 2181ms
+	BeginReloadAssembly (201ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (390ms)
+		LoadAssemblies (455ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (58ms)
+			TypeCache.Refresh (44ms)
+				TypeCache.ScanAssembly (37ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (1478ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (263ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (89ms)
+			ProcessInitializeOnLoadAttributes (129ms)
+			ProcessInitializeOnLoadMethodAttributes (15ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 35.11 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3844 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 118 unused Assets / (41.1 KB). Loaded Objects now: 4319.
+Memory consumption went from 136.8 MB to 136.7 MB.
+Total: 2.300100 ms (FindLiveObjects: 0.159800 ms CreateObjectMapping: 0.075700 ms MarkObjects: 1.976400 ms  DeleteObjects: 0.087400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityEngine.JSONSerializeModule:  -> 596942bc12097cc779c4b338cf24918c
+  custom:scripting/precompiled-assembly-types:UnityEngine.InputModule:  -> 55a759b917ecac81de4f030da39a9f97
+  custom:scripting/precompiled-assembly-types:Unity.Postprocessing.Runtime:  -> f8fedb41e812cf091165e6bf224bcca1
+  custom:scripting/precompiled-assembly-types:UnityEngine.UnityWebRequestModule:  -> 4a6cc27a2e8bfaa828ecca2d9fa9678b
+  custom:scripting/precompiled-assembly-types:UnityEngine.AIModule:  -> 76dec9f8d7155fbb5f760d920cb75ecc
+  custom:scripting/precompiled-assembly-types:UnityEngine.DirectorModule:  -> 5a41ecfb0647ad7443f9e4e768c29de0
+  custom:scripting/precompiled-assembly-types:UnityEngine.IMGUIModule:  -> 15c9f94d17c75266e85c6304d4e23e43
+  custom:scripting/precompiled-assembly-types:UnityEngine.PhysicsModule:  -> b5ff96c8723db6379780c0f450eafba7
+  custom:scripting/precompiled-assembly-types:UnityEngine.UnityAnalyticsModule:  -> 3619bdfd1af67814ab3a46d40ad67eef
+  custom:scripting/precompiled-assembly-types:UnityEngine.SharedInternalsModule:  -> 5a21702227a0e241030feedd0a092868
+  custom:scripting/precompiled-assembly-types:UnityEngine.AssetBundleModule:  -> 59b0d7ffbb6be5ad5e9cfb82d13ed64e
+  custom:scripting/precompiled-assembly-types:UnityEngine.TextCoreFontEngineModule:  -> bee3e181106b02302798e2a469a7de11
+  custom:scripting/precompiled-assembly-types:UnityEngine.TerrainModule:  -> e63988b6510b73d1aa3a4939863a1188
+  custom:scripting/precompiled-assembly-types:Newtonsoft.Json:  -> 646eac3425562f1d825ecf6f748f5720
+  custom:scripting/precompiled-assembly-types:UnityEngine:  -> e2d8a1d66e8b38f2a7d061532393d40e
+  custom:scripting/precompiled-assembly-types:UnityEngine.GridModule:  -> 45f21b1be72dfd49d61f8592e95ba7cb
+  custom:scripting/precompiled-assembly-types:System.Configuration:  -> ea4ab8fb2131cbfb4f7cee85d1917397
+  custom:scripting/precompiled-assembly-types:Mono.Security:  -> 834e98457c27ba900ca8f8cfc7516454
+  custom:scripting/precompiled-assembly-types:UnityEngine.XRModule:  -> 59501bb4a2425d0da3180028cfff517e
+  custom:scripting/precompiled-assembly-types:UnityEngine.TextCoreTextEngineModule:  -> 1fbf41cf1943bb8d89779842da83420f
+  custom:scripting/precompiled-assembly-types:UnityEngine.TextRenderingModule:  -> e8079fccf204b08f68be2b6bd4abf4cf
+  custom:scripting/precompiled-assembly-types:UnityEngine.TilemapModule:  -> f9a4f612cc127b68c86ef8af6f342292
+  custom:scripting/precompiled-assembly-types:UnityEngine.AndroidJNIModule:  -> d1c41e070afa0129973839a98e9440e5
+  custom:scripting/precompiled-assembly-types:UnityEngine.ParticleSystemModule:  -> f2c1258fe73c0ac15787a074faffcdb8
+  custom:scripting/precompiled-assembly-types:UnityEngine.SpriteShapeModule:  -> 61597c2695fe0ddbe29fc8b4192fb9f2
+  custom:scripting/precompiled-assembly-types:UnityEngine.VideoModule:  -> 71854c495e43ff2539d4d5d23bf3e327
+  custom:scripting/precompiled-assembly-types:Unity.InputSystem:  -> bc09da6713ce142d30e11c29c4cb7b7e
+  custom:scripting/precompiled-assembly-types:UnityEngine.AudioModule:  -> 5b94415a7c3f5323b751ff11795f0092
+  custom:scripting/precompiled-assembly-types:UnityEngine.UIElementsNativeModule:  -> 16d119472f4ebb5e51b6c6adf1f6c917
+  custom:scripting/precompiled-assembly-types:UnityEngine.AnimationModule:  -> 2afa8e21a19f50fbb2429b650b6ee119
+  custom:scripting/precompiled-assembly-types:UnityEngine.ScreenCaptureModule:  -> e4abcac615cf66bfc77f6649493f3ba7
+  custom:scripting/precompiled-assembly-types:UnityEngine.UIModule:  -> e4454c8481ab0650d9ba4c916a0b3f1b
+  custom:scripting/precompiled-assembly-types:UnityEngine.InputLegacyModule:  -> 70d142f7ff1ec518fa55b93ce12fdacf
+  custom:scripting/precompiled-assembly-types:UnityEngine.VFXModule:  -> d4d4bd1faeca2309c067421d8bd99b6b
+  custom:scripting/precompiled-assembly-types:UnityEngine.Physics2DModule:  -> ef56effa25b46c85ec13674b9efa5a90
+  custom:scripting/precompiled-assembly-types:UnityEngine.CoreModule:  -> af863167a3509519d4979b481e710b41
+  custom:scripting/precompiled-assembly-types:UnityEngine.SubsystemsModule:  -> e6bc94dfeffc7c4fabc47885a0cd7577
+  custom:scripting/precompiled-assembly-types:UnityEngine.UIElementsModule:  -> 96565b5bc858241104769f58074eb514
+  custom:scripting/precompiled-assembly-types:UnityEngine.VRModule:  -> 75a7bc48828d19f531bda372c89ee9fb

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u9879\u76EE\\Survivor-like type\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02F777E9-8431-BBB5-77FF-BDC35633D763}|Assembly-CSharp-Editor.csproj|d:\\\u9879\u76EE\\survivor-like type\\assets\\editor\\addressablesbuildsingleimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02F777E9-8431-BBB5-77FF-BDC35633D763}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\addressablesbuildsingleimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddressablesBuildSingleImage.cs",
+              "DocumentMoniker": "D:\\\u9879\u76EE\\Survivor-like type\\Assets\\Editor\\AddressablesBuildSingleImage.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\AddressablesBuildSingleImage.cs",
+              "ToolTip": "D:\\\u9879\u76EE\\Survivor-like type\\Assets\\Editor\\AddressablesBuildSingleImage.cs",
+              "RelativeToolTip": "Assets\\Editor\\AddressablesBuildSingleImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T01:34:45.853Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
